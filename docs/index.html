@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Energy · Field studies</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#142d32;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1180px,92%);margin:0 auto 5rem}header{padding:42px 0 25px;border-top:6px solid #142d32}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(38px,6vw,78px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:19px 0}
+h2{font-size:22px;line-height:1.23;letter-spacing:-.025em}h3{font-size:16px}
+.intro{max-width:760px;font-size:18px}small,.tag,summary,label,.count,button{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+.top,.filters,nav,.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+a{color:#185367;text-underline-offset:.2em}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #286bcf;outline-offset:3px}
+nav{justify-content:flex-start;gap:6px}button,input{padding:11px 14px;border:1px solid #aeb8b6;border-radius:4px;background:transparent;color:inherit}
+input{max-width:100%;font-size:16px}button,summary{cursor:pointer}button[aria-pressed=true]{background:#142d32;border-color:#142d32;color:white}
+.filters{padding:18px 0;border-block:1px solid #b9c3c0}label{display:flex;align-items:center;gap:8px;max-width:100%}
+.count{display:block;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px;align-items:start}
+article{--ink:#35566a;background:white;padding:22px;border:1px solid #dedfd9;border-top:4px solid var(--ink);border-radius:4px;overflow-wrap:anywhere}
+article[data-field=energy]{--ink:#94600d}article[data-field=mechanical]{--ink:#973c28}article[data-field=aerospace]{--ink:#006961}
+.tag{color:var(--ink);display:block;margin-bottom:12px}.num{font:500 36px/1.1 Georgia,serif;color:var(--ink);margin:22px 0 4px;letter-spacing:-.025em}
+.unit{display:block;color:#546465;font-size:14px;margin-bottom:14px}article p{font-size:15px}details{margin-top:16px;border-top:1px solid #e3e5e3;padding:14px 0 0}
+details p{margin:10px 0}summary{color:var(--ink)}.foot{justify-content:flex-start;font-size:14px;margin-top:18px}footer{margin-top:36px;border-top:1px solid #bcc6c2;padding-top:20px;font-size:14px}
+.chart{margin:22px 0 10px;padding:20px 22px;background:#e6eeea;border-radius:5px}.chart p{font-size:14px;margin-top:6px}
+.row{display:grid;grid-template-columns:minmax(100px,200px) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:9px 0}
+.track{background:#ceded9;height:12px}.bar{height:100%;background:#167368}.row b{text-align:right;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}@media(max-width:540px){article{padding:18px}.row{grid-template-columns:105px 1fr 46px}input{min-width:0;width:100%}header{padding-top:24px}}
+@media print{.filters,.count{display:none}article{break-inside:avoid}.grid{display:block}}
+</style><main><header>
+<div class="top"><small>Research / Field studies</small><small>01 &nbsp;·&nbsp; 14 Dec 2026</small></div>
+<h1>Energy</h1><p class="intro">A diversified portfolio met more requests. Feeder constraints removed 11 of its 27 successful single-bus cases. Compare losses at the same delivered service before choosing a storage strategy.</p>
+<section class="chart"><h3>Complete 48-hour service in 48 network scenarios</h3>
+<div class="row"><span>Selected · single bus</span><div class="track"><div class="bar" style="width:56.250%"></div></div><b>27</b></div>
+<div class="row"><span>Selected · feeders</span><div class="track"><div class="bar" style="width:33.333%"></div></div><b>16</b></div>
+<div class="row"><span>Reference · feeders</span><div class="track"><div class="bar" style="width:31.250%"></div></div><b>15</b></div>
+<p>EN-06 transfer study. The network imposes losses and capacity limits. All 16 cold scenarios retained deficits.</p></section>
+</header><div class="filters"><nav aria-label="Filter records">
+<button id="expand" aria-pressed="false">Show limits</button></nav><label>Find <input type="search" placeholder="Topic or study ID"></label></div><span class="count" aria-live="polite"></span><section class="grid">
+<article data-field="energy">
+<span class="tag">energy &nbsp;/&nbsp; EN-03</span><h2>Supply diversity</h2>
+<div class="num">10 / 18</div><span class="unit">complete windows with ten families</span>
+<p>Reallocating 5.2 kW and changing dispatch lifted complete service from 7 to 11 windows. Ten received at least 1% of served energy from each family, nine from all 14 technologies. No cold window passed.</p><details><summary>Limits and next test</summary>
+<p>Same synthetic demand and stock. Reusing these windows limits generalization.</p><p><strong>Next test</strong> &nbsp;Compare seasonal storage and flexible demand at fixed capacity on a new cold trace.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/energy-orchestration/blob/22a5e38ca19e0b4d5a51c3988315f452ef121fcc/studies/EN-03/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/energy-orchestration/blob/22a5e38ca19e0b4d5a51c3988315f452ef121fcc/studies/EN-03/allocation/README.md">Allocation</a>
+<a href="https://github.com/alvarovillalbaa/energy-orchestration/pull/3">PR</a>
+</div></article>
+<article data-field="energy">
+<span class="tag">energy &nbsp;/&nbsp; EN-06</span><h2>Distribution to 10,000 loads</h2>
+<div class="num">16 / 48</div><span class="unit">complete windows on constrained feeders</span>
+<p>The selected mix cleared 27 windows on a single bus. With feeder limits it cleared 16. Against the feeder benchmark, mean unmet demand fell from 75.84 to 46.79 MWh while wire losses rose from 12.04 to 13.11 MWh.</p><details><summary>Limits and next test</summary>
+<p>Synthetic radial network and 48-hour events. Serving more energy can raise absolute loss.</p><p><strong>Next test</strong> &nbsp;Match served load before comparing losses and test local storage against feeder upgrades.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/distribution-networks/blob/255e1ed2d51351d764021f5bb38ee848ad17df7a/studies/EN-06/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/distribution-networks/blob/255e1ed2d51351d764021f5bb38ee848ad17df7a/studies/EN-06/transfer/README.md">Transfer</a>
+<a href="https://github.com/alvarovillalbaa/distribution-networks/pull/1">PR</a>
+</div></article>
+<article data-field="energy">
+<span class="tag">energy &nbsp;/&nbsp; EN-01</span><h2>Light capture and useful yield</h2>
+<div class="num">−2.11 kWh/m²</div><span class="unit">annual AC change with the darker surface</span>
+<p>Madrid 2023 saw 133.75 kWh/m² more modeled absorption but less electrical output as the panel heated. Selective optics exported 321.60 versus 296.23 kWh/m² for glass. At fixed glass, 30° south led the five-angle development grid.</p><details><summary>Limits and next test</summary>
+<p>Reanalysis weather with assumed optical and electrical properties. The angle study reuses site-years.</p><p><strong>Next test</strong> &nbsp;Hold conversion efficiency constant and measure angle-dependent response and temperature together.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/solar-capture/blob/48a24e54d9557a81cd1ada11cef3b463587a10a0/studies/EN-01/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/solar-capture/blob/48a24e54d9557a81cd1ada11cef3b463587a10a0/studies/EN-01/orientation/README.md">Orientation</a>
+<a href="https://github.com/alvarovillalbaa/solar-capture/pull/3">PR</a>
+</div></article>
+<article data-field="energy">
+<span class="tag">energy &nbsp;/&nbsp; EN-07</span><h2>Power delivery beyond cables</h2>
+<div class="num">100.45 kWh</div><span class="unit">incident energy for 24 kWh on orbit</span>
+<p>Normal operation favored onboard solar. The microwave path took 532.88 kWh and the laser path 639.46. Only microwave met demand in the interrupted case. The terrestrial study separates lines, carriers and wireless routes.</p><details><summary>Limits and next test</summary>
+<p>Availability, conversion and buffer limits are assumptions. Orbital and ground missions have different inputs.</p><p><strong>Next test</strong> &nbsp;Use observed availability distributions and size the buffer at equal service reliability.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/power-transfer/blob/c28ff341d0639f03a9b8903f6135f34fad293a20/studies/EN-07/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/power-transfer/pull/1">PR</a>
+</div></article>
+<article data-field="energy">
+<span class="tag">energy &nbsp;/&nbsp; EN-08</span><h2>Garage and home battery fires</h2>
+<div class="num">37</div><span class="unit">covered-parking incidents reviewed</span>
+<p>Danish counts identified 31 conventional, four electric and one hybrid vehicle fire, leaving one unassigned. The rate ordering flips with assumed parking exposure. The German stationary-storage series has a separate denominator.</p><details><summary>Limits and next test</summary>
+<p>The records cannot attribute individual garage risk, motor effects, ignition cause or comparative severity.</p><p><strong>Next test</strong> &nbsp;Link parking hours, charging status, ignition origin and losses by installation type before estimating rates.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/residential-electrical-safety/blob/673fecc54c96715a43a545d7d12c9e3f9987d9d3/studies/EN-08/README.md">Report</a>
+<a href="https://github.com/alvarovillalbaa/residential-electrical-safety/pull/1">PR</a>
+</div></article>
+</section><footer>Model comparisons and evidence reviews • No physical qualification. Study links open the reviewed revisions. Private links require GitHub access.</footer></main>
+<script>
+const search=document.querySelector('input'), buttons=[...document.querySelectorAll('button[data-show]')];
+const cards=[...document.querySelectorAll('article')];
+let chosen='all';
+function filter(){
+  const words=search.value.toLowerCase().trim().split(/\s+/);
+  for(const card of cards){
+    card.hidden=(chosen!=='all' && card.dataset.field!==chosen)
+      || !words.every(term=>card.textContent.toLowerCase().includes(term));
+  }
+  for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.show===chosen));
+  const shown=cards.filter(c=>!c.hidden).length;
+  document.querySelector('.count').textContent=shown ? shown+' of '+cards.length+' records' : 'No matches. Clear the search or change fields.';
+}
+for(const button of buttons)button.addEventListener('click',()=>{chosen=button.dataset.show;filter()});
+search.addEventListener('input',filter);
+const more=document.querySelector('#expand');
+more.addEventListener('click',()=>{
+  const open=more.getAttribute('aria-pressed')!=='true';
+  document.querySelectorAll('details').forEach(d=>d.open=open);
+  more.setAttribute('aria-pressed',String(open));
+  more.textContent=open?'Collapse all':'Show limits';
+});
+filter();
+</script></html>
