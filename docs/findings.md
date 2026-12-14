@@ -10,7 +10,7 @@ The EN-02 to EN-03 handoff retains the initial refusal and the corrected v1.0.1 
 
 Same synthetic demand and stock. Reusing these windows limits generalization. Compare seasonal storage and flexible demand at fixed capacity on a new cold trace.
 
-[Report](https://github.com/alvarovillalbaa/energy-orchestration/blob/22a5e38ca19e0b4d5a51c3988315f452ef121fcc/studies/EN-03/README.md) · [Allocation](https://github.com/alvarovillalbaa/energy-orchestration/blob/22a5e38ca19e0b4d5a51c3988315f452ef121fcc/studies/EN-03/allocation/README.md) · [PR](https://github.com/alvarovillalbaa/energy-orchestration/pull/3)
+[Report](https://github.com/alvarovillalbaa/energy-orchestration/blob/371365b71ae9ee2d5008166dd269376e8ac3196b/studies/EN-03/README.md) · [Allocation](https://github.com/alvarovillalbaa/energy-orchestration/blob/371365b71ae9ee2d5008166dd269376e8ac3196b/studies/EN-03/allocation/README.md) · [PR](https://github.com/alvarovillalbaa/energy-orchestration/pull/3)
 
 ## EN-06 · Distribution to 10,000 loads
 
@@ -26,7 +26,7 @@ Synthetic radial network and 48-hour events. Serving more energy can raise absol
 
 Reanalysis weather with assumed optical and electrical properties. The angle study reuses site-years. Hold conversion efficiency constant and measure angle-dependent response and temperature together.
 
-[Report](https://github.com/alvarovillalbaa/solar-capture/blob/48a24e54d9557a81cd1ada11cef3b463587a10a0/studies/EN-01/README.md) · [Orientation](https://github.com/alvarovillalbaa/solar-capture/blob/48a24e54d9557a81cd1ada11cef3b463587a10a0/studies/EN-01/orientation/README.md) · [PR](https://github.com/alvarovillalbaa/solar-capture/pull/3)
+[Report](https://github.com/alvarovillalbaa/solar-capture/blob/feaba71a89c37fc468803f71fa8e360b3b98ad6b/studies/EN-01/README.md) · [Orientation](https://github.com/alvarovillalbaa/solar-capture/blob/feaba71a89c37fc468803f71fa8e360b3b98ad6b/studies/EN-01/orientation/README.md) · [PR](https://github.com/alvarovillalbaa/solar-capture/pull/3)
 
 ## EN-07 · Power delivery beyond cables
 

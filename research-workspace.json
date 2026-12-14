@@ -6,7 +6,7 @@
     {
       "repository": "solar-capture",
       "id": "EN-01",
-      "commit": "48a24e54d9557a81cd1ada11cef3b463587a10a0",
+      "commit": "feaba71a89c37fc468803f71fa8e360b3b98ad6b",
       "reviews": [
         "https://github.com/alvarovillalbaa/solar-capture/pull/2",
         "https://github.com/alvarovillalbaa/solar-capture/pull/3"
@@ -48,7 +48,7 @@
     {
       "repository": "storage-density",
       "id": "EN-02",
-      "commit": "1ed34aebbe8a6e1e9865f6c18288ab377739d176",
+      "commit": "7b968bc8bae0ad525e4f5aadfb053eda1ea5620f",
       "reviews": [
         "https://github.com/alvarovillalbaa/storage-density/pull/2"
       ],
@@ -67,7 +67,7 @@
     {
       "repository": "energy-orchestration",
       "id": "EN-03",
-      "commit": "22a5e38ca19e0b4d5a51c3988315f452ef121fcc",
+      "commit": "371365b71ae9ee2d5008166dd269376e8ac3196b",
       "reviews": [
         "https://github.com/alvarovillalbaa/energy-orchestration/pull/2",
         "https://github.com/alvarovillalbaa/energy-orchestration/pull/3"
@@ -125,7 +125,7 @@
     {
       "repository": "thermal-efficiency",
       "id": "EN-04",
-      "commit": "a0e4540e36e3272dee0dbbf1a1b97e05372f1953",
+      "commit": "c6f4ef4dbacc36d1f79e21d8f1257be34f1a9797",
       "reviews": [
         "https://github.com/alvarovillalbaa/thermal-efficiency/pull/2"
       ],
@@ -145,7 +145,7 @@
     {
       "repository": "demand-flexibility",
       "id": "EN-05",
-      "commit": "6b9c78a68214504eeaf12d9bcab952c3eecb187e",
+      "commit": "9a305c73d060f47409ff6498299074ee09d2703b",
       "reviews": [
         "https://github.com/alvarovillalbaa/demand-flexibility/pull/2"
       ],

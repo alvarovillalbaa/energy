@@ -12,8 +12,8 @@
       "next": "Compare seasonal storage and flexible demand at fixed capacity on a new cold trace.",
       "field": "energy",
       "links": {
-        "Report": "https://github.com/alvarovillalbaa/energy-orchestration/blob/22a5e38ca19e0b4d5a51c3988315f452ef121fcc/studies/EN-03/README.md",
-        "Allocation": "https://github.com/alvarovillalbaa/energy-orchestration/blob/22a5e38ca19e0b4d5a51c3988315f452ef121fcc/studies/EN-03/allocation/README.md",
+        "Report": "https://github.com/alvarovillalbaa/energy-orchestration/blob/371365b71ae9ee2d5008166dd269376e8ac3196b/studies/EN-03/README.md",
+        "Allocation": "https://github.com/alvarovillalbaa/energy-orchestration/blob/371365b71ae9ee2d5008166dd269376e8ac3196b/studies/EN-03/allocation/README.md",
         "PR": "https://github.com/alvarovillalbaa/energy-orchestration/pull/3"
       }
     },
@@ -42,8 +42,8 @@
       "next": "Hold conversion efficiency constant and measure angle-dependent response and temperature together.",
       "field": "energy",
       "links": {
-        "Report": "https://github.com/alvarovillalbaa/solar-capture/blob/48a24e54d9557a81cd1ada11cef3b463587a10a0/studies/EN-01/README.md",
-        "Orientation": "https://github.com/alvarovillalbaa/solar-capture/blob/48a24e54d9557a81cd1ada11cef3b463587a10a0/studies/EN-01/orientation/README.md",
+        "Report": "https://github.com/alvarovillalbaa/solar-capture/blob/feaba71a89c37fc468803f71fa8e360b3b98ad6b/studies/EN-01/README.md",
+        "Orientation": "https://github.com/alvarovillalbaa/solar-capture/blob/feaba71a89c37fc468803f71fa8e360b3b98ad6b/studies/EN-01/orientation/README.md",
         "PR": "https://github.com/alvarovillalbaa/solar-capture/pull/3"
       }
     },
