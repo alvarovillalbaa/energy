@@ -1,0 +1,98 @@
+{
+  "title": "Energy",
+  "intro": "A diversified portfolio met more requests. Feeder constraints removed 11 of its 27 successful single-bus cases. Compare losses at the same delivered service before choosing a storage strategy.",
+  "records": [
+    {
+      "id": "EN-03",
+      "title": "Supply diversity",
+      "value": "10 / 18",
+      "unit": "complete windows with ten families",
+      "finding": "Reallocating 5.2 kW and changing dispatch lifted complete service from 7 to 11 windows. Ten received at least 1% of served energy from each family, nine from all 14 technologies. No cold window passed.",
+      "limit": "Same synthetic demand and stock. Reusing these windows limits generalization.",
+      "next": "Compare seasonal storage and flexible demand at fixed capacity on a new cold trace.",
+      "field": "energy",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/energy-orchestration/blob/371365b71ae9ee2d5008166dd269376e8ac3196b/studies/EN-03/README.md",
+        "Allocation": "https://github.com/alvarovillalbaa/energy-orchestration/blob/371365b71ae9ee2d5008166dd269376e8ac3196b/studies/EN-03/allocation/README.md",
+        "PR": "https://github.com/alvarovillalbaa/energy-orchestration/pull/3"
+      }
+    },
+    {
+      "id": "EN-06",
+      "title": "Distribution to 10,000 loads",
+      "value": "16 / 48",
+      "unit": "complete windows on constrained feeders",
+      "finding": "The selected mix cleared 27 windows on a single bus. With feeder limits it cleared 16. Against the feeder benchmark, mean unmet demand fell from 75.84 to 46.79 MWh while wire losses rose from 12.04 to 13.11 MWh.",
+      "limit": "The 1.0.2 correction removed two rounding artifacts on the same synthetic 48-hour events. Service counts held. Serving more energy can raise absolute loss.",
+      "next": "Match served load before comparing losses and test local storage against feeder upgrades.",
+      "field": "energy",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/distribution-networks/blob/32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b/studies/EN-06/README.md",
+        "Transfer": "https://github.com/alvarovillalbaa/distribution-networks/blob/32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b/studies/EN-06/transfer/README.md",
+        "PR": "https://github.com/alvarovillalbaa/distribution-networks/pull/1"
+      }
+    },
+    {
+      "id": "EN-01",
+      "title": "Light capture and useful yield",
+      "value": "−2.11 kWh/m²",
+      "unit": "annual AC change with the darker surface",
+      "finding": "Madrid 2023 saw 133.75 kWh/m² more modeled absorption but less electrical output as the panel heated. Selective optics exported 321.60 versus 296.23 kWh/m² for glass. At fixed glass, 30° south led the five-angle development grid.",
+      "limit": "Reanalysis weather with assumed optical and electrical properties. The angle study reuses site-years.",
+      "next": "Hold conversion efficiency constant and measure angle-dependent response and temperature together.",
+      "field": "energy",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/solar-capture/blob/feaba71a89c37fc468803f71fa8e360b3b98ad6b/studies/EN-01/README.md",
+        "Orientation": "https://github.com/alvarovillalbaa/solar-capture/blob/feaba71a89c37fc468803f71fa8e360b3b98ad6b/studies/EN-01/orientation/README.md",
+        "PR": "https://github.com/alvarovillalbaa/solar-capture/pull/3"
+      }
+    },
+    {
+      "id": "EN-07",
+      "title": "Power delivery beyond cables",
+      "value": "100.45 kWh",
+      "unit": "incident energy for 24 kWh on orbit",
+      "finding": "Normal operation favored onboard solar. The microwave path took 532.88 kWh and the laser path 639.46. Only microwave met demand in the interrupted case. The terrestrial study separates lines, carriers and wireless routes.",
+      "limit": "Availability, conversion and buffer limits are assumptions. Orbital and ground missions have different inputs.",
+      "next": "Use observed availability distributions and size the buffer at equal service reliability.",
+      "field": "energy",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/power-transfer/blob/c28ff341d0639f03a9b8903f6135f34fad293a20/studies/EN-07/README.md",
+        "PR": "https://github.com/alvarovillalbaa/power-transfer/pull/1"
+      }
+    },
+    {
+      "id": "EN-08",
+      "title": "Garage and home battery fires",
+      "value": "37",
+      "unit": "covered-parking incidents reviewed",
+      "finding": "Danish counts identified 31 conventional, four electric and one hybrid vehicle fire, leaving one unassigned. The rate ordering flips with assumed parking exposure. The German stationary-storage series has a separate denominator.",
+      "limit": "The records cannot attribute individual garage risk, motor effects, ignition cause or comparative severity.",
+      "next": "Link parking hours, charging status, ignition origin and losses by installation type before estimating rates.",
+      "field": "energy",
+      "links": {
+        "Report": "https://github.com/alvarovillalbaa/residential-electrical-safety/blob/673fecc54c96715a43a545d7d12c9e3f9987d9d3/studies/EN-08/README.md",
+        "PR": "https://github.com/alvarovillalbaa/residential-electrical-safety/pull/1"
+      }
+    }
+  ],
+  "chart": {
+    "title": "Complete 48-hour service in 48 network scenarios",
+    "scale": 48,
+    "values": [
+      [
+        "Selected · single bus",
+        27
+      ],
+      [
+        "Selected · feeders",
+        16
+      ],
+      [
+        "Reference · feeders",
+        15
+      ]
+    ],
+    "note": "EN-06 transfer study. The network imposes losses and capacity limits. All 16 cold scenarios retained deficits."
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "field": "energy",
+  "release": "field-studies-v1",
+  "projects": [
+    {
+      "repository": "solar-capture",
+      "id": "EN-01",
+      "commit": "feaba71a89c37fc468803f71fa8e360b3b98ad6b",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/solar-capture/pull/2",
+        "https://github.com/alvarovillalbaa/solar-capture/pull/3"
+      ],
+      "studies": [
+        "EN-01"
+      ],
+      "artifacts": {
+        "studies/EN-01/README.md": "7f89e2f2f3b850a2549825b763013c754365219b35d0b413b1727002ab74fefa",
+        "studies/EN-01/first-attempt.json": "d5d98a019cc9abe6a3b6b92cd4a5e2c0e580313d4c6d8c65f62a4113ebfe9478",
+        "studies/EN-01/freeze.json": "f542f7098a3dbfdcfd93d6e6f4beaab8cfd8806a9ebd5689f421ee1630747e8f",
+        "studies/EN-01/orientation/README.md": "a51f4d8f3513fab2135c78c9214160b9d7ded972592cc282c9222f9e54c2f1e0",
+        "studies/EN-01/orientation/first-attempt.json": "d581b552fb91a49c0b13c9f19245e7b21f1785720e1e68d7a409ec51cbe3dc7c",
+        "studies/EN-01/orientation/freeze.json": "a420659d5b80c346d54dc7b14935296a662ce5dfadb10a823588236dd96b80ea",
+        "studies/EN-01/orientation/protocol.json": "fc7b4a679a8b48b97c03be80734b2fbc58ce0b8d80e50ef7f386ba7281c2b94c",
+        "studies/EN-01/orientation/result.json": "bcd662b0bf1642f5720ad8752d3b998b70de82dd8e402422bf58ce363b678b89",
+        "studies/EN-01/orientation/run.py": "2532ccd507ad49bfb564f1147affb03c2e797a3c1df9a430e05803c4294c837f",
+        "studies/EN-01/prepare.py": "09d4dacb0ef43d0b983f116073825c12c25f408cc0dc0e2e50bb0208b2b614e7",
+        "studies/EN-01/protocol.json": "8e30354d53883fd973d77bef89f48a856132d74040155401af0d70a4170de8f0",
+        "studies/EN-01/result.json": "2157aca88e3315657ce8ffd566a7015c21661337b367f6762b5eb2372956b7be",
+        "studies/EN-01/run.py": "239e4fd2be18ae10a94019d953a0167d300305582f63249fc65c813af48144c7",
+        "studies/EN-01/weather.csv.gz": "e4bcddae65c4331bf9d064dbfc301df210b834c341185b631e90134989f6d2f7"
+      },
+      "checks": [
+        {
+          "script": "studies/EN-01/orientation/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/EN-01/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "storage-density",
+      "id": "EN-02",
+      "commit": "7b968bc8bae0ad525e4f5aadfb053eda1ea5620f",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/storage-density/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "bccf778f7d13a18353974094284aa1652724e09b64b3405ef0c765a31c04d87e",
+        "docs/results/2026/12-04/lfp-calorimetry-composition-bias-findings.md": "3b78dced32c9f9895a874c05ec414a76fcd1cf105adfa8f56ffc7d8f59f7a3c7",
+        "docs/results/2026/12-04/lfp-calorimetry-composition-bias-verification.json": "562e4cee5b64a2903801336a19fe7e0388c0c47523117261dcfd220551a71b63",
+        "successors/lfp-calorimetry-composition-bias-v1.0.1/freeze.json": "8163fcfd8e0892aa2d0ed8de0eec94e7bf724f9ad6b5c026bb9922c052c7d836",
+        "successors/lfp-calorimetry-composition-bias-v1/freeze.json": "a5a31cf6dec05e031a32a748478a28ec53c6b04177f46dbfe11eeda3cab25c57",
+        "successors/lfp-calorimetry-composition-bias-v1/results/first-attempt.json": "5ec8f548a1afe68e63c39ec867de11719a9d06f73e51efc310e68d49badf7598",
+        "successors/lfp-calorimetry-composition-bias-v1/results/study.json": "e73cc989f97c95dd882477ede367b061b2373848a25c2081aa45427243ac491c"
+      },
+      "checks": []
+    },
+    {
+      "repository": "energy-orchestration",
+      "id": "EN-03",
+      "commit": "371365b71ae9ee2d5008166dd269376e8ac3196b",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/energy-orchestration/pull/2",
+        "https://github.com/alvarovillalbaa/energy-orchestration/pull/3"
+      ],
+      "studies": [
+        "EN-03"
+      ],
+      "artifacts": {
+        "docs/results/2026/12-13/solar-hakadi-retimed-clock-findings.md": "fbe03ad4ec7cd33d5c6cf901717d127ab30ca2d7989f652e5220dc70848a32cf",
+        "docs/results/2026/12-13/solar-hakadi-retimed-clock-verification.json": "6dfd5fb8987e28cd9a88ab98f191213edfc46869c0cb9c79d269f7ff8b9040d1",
+        "studies/EN-03/README.md": "5d3018341e7843da1c16d8cc85f5370b720293e6c2c6f977dfbffffb19870d35",
+        "studies/EN-03/allocation/README.md": "caf6372fa73fa1f10cd3a24f5bb5f604ba6d64b65dc442e8f36f50b850ebde4b",
+        "studies/EN-03/allocation/first-attempt.json": "6e4961944fb192b5cd508ad047c2eefa5555ed887ff41c578ee23db69aee1c46",
+        "studies/EN-03/allocation/freeze.json": "a000f29fc2c3db6751c804320b37561f5f06872d106e67fba7ad2f9416a39b5f",
+        "studies/EN-03/allocation/protocol.json": "d99300d9c3600a6feb833dfdc9f02e63a03b34768854b4b8638ac39ef3e18886",
+        "studies/EN-03/allocation/result.json": "d5755a0b4011b5c856a9ac3e75f54fb92dfe2c8f6f9fa1f05f3f9039623f3e27",
+        "studies/EN-03/allocation/run.py": "28abac799544b605fec913f159e30ef43382a02c0cc44fed4125f2215efcd8a8",
+        "studies/EN-03/check_handoff.py": "03517183975a6c161fbeb38c4b10f445b4ed1109055eeca61325122f78e6df92",
+        "studies/EN-03/first-attempt.json": "147fd39ec21901b4e6920048bf0435ed64da6fe2ffd0e93e0fc8891608ba0ab6",
+        "studies/EN-03/freeze.json": "a14402f32ad477a88720e1edb5bbd8ea75d4cf4739ce2301b7daa37061c58dab",
+        "studies/EN-03/offers.json": "e48c2fde5c4d1acdb43e950329db69343b21c25ed82303dccc51a4fcf6d1a05f",
+        "studies/EN-03/project.py": "e8cb396b709f25b11e0c738b095115e28ffc0dd99b772578a91c0def52baaa41",
+        "studies/EN-03/protocol.json": "ffb622761fb5690ad204ed9a8b56db87c4db1a8b3c814b881e5974573ca473c1",
+        "studies/EN-03/result.json": "f8d65cbebac4756661c86f15c5164604eaf26cd14c2600b1f68930e1c8393be4",
+        "studies/EN-03/run.py": "dd8ff8d3a064554e02b80dc76343ebb8b6df4621c385bb906af93ae4549d9204",
+        "successors/solar-hakadi-retimed-clock-v1.0.1/README.md": "340256593c594cbfc291d986d3f71076d1426e49b7ae44bebff8b77f34efb2a8",
+        "successors/solar-hakadi-retimed-clock-v1.0.1/freeze.json": "6f167c92b9a0d0317e1ab221af42b6bc8cd6a01b4de49eca546ba874206388c9",
+        "successors/solar-hakadi-retimed-clock-v1.0.1/protocol.json": "0d62d9b6b461c3190d23756beceecf3ebc9829c39497020015d8f3fa10aabc8f",
+        "successors/solar-hakadi-retimed-clock-v1.0.1/results/first-attempt.json": "c93de71a643ff89a30c064e9b706a510fc02437be1dc523395590c9b9dcf3380",
+        "successors/solar-hakadi-retimed-clock-v1.0.1/results/study.json": "14e381516f37bdd9b33cd5dcf5c423e2264af7896e9d468bcd74f723005ad8b7",
+        "successors/solar-hakadi-retimed-clock-v1.0.1/run_retimed_clock_join.py": "5daf1ba4ce273c650f379db2411d2b8bf4771db40b49f9cf41f04c9eb6c89f2c",
+        "successors/solar-hakadi-retimed-clock-v1/first-refusal.json": "c485d611a0a18751b07fc602f38a3839e046060d95d6b5d5ab232fea16290f21",
+        "successors/solar-hakadi-retimed-clock-v1/protocol.json": "f7f515520dbe5034b0e5cd4ed830af2b04653a38967d895e38c3c11c4336b684",
+        "tools/verify_solar_hakadi_retimed_clock_1_0_1.py": "dea144922eeba0ffb8bf04c4391f3f687b8edf9b1222df971c1f8a41a1aa8551"
+      },
+      "checks": [
+        {
+          "script": "studies/EN-03/allocation/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/EN-03/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/EN-03/check_handoff.py",
+          "args": []
+        }
+      ]
+    },
+    {
+      "repository": "thermal-efficiency",
+      "id": "EN-04",
+      "commit": "c6f4ef4dbacc36d1f79e21d8f1257be34f1a9797",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/thermal-efficiency/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "5b90547c1c593930014924ddcc3100e52ee0667ff25438b023e1b1becccba5f1",
+        "docs/results/2026/12-03/nrel-site2-weather-pairs-findings.md": "a8cbcff16823d070f7eaeec9bec313c378ca6801cc9394563116aa411ca16ecb",
+        "docs/results/2026/12-03/nrel-site2-weather-pairs-verification.json": "c4d3a717aee497b2f404f96ce6ff9c837a3f29199fbc9f20683e00feef8e0c37",
+        "successors/nrel-site2-weather-pairs-v1/README.md": "c09347beea96f686e98ce9dc4cddee3d0faf4ba247039a94a011b31ea6fda46c",
+        "successors/nrel-site2-weather-pairs-v1/freeze.json": "d7d2a62e98a01953cb1b70f160e40f65325547253c5335801d39564bbe4b361a",
+        "successors/nrel-site2-weather-pairs-v1/protocol.json": "6d9b174b50201de69727e2d785cb2d52063a4f4b1e8f3e430091e51f77019dfc",
+        "successors/nrel-site2-weather-pairs-v1/results/first-attempt.json": "076f602469254222f1cddbfe04ea246cf55db42687ad0e743f892504bae58d7c",
+        "successors/thermal-response-exchange-v1/results/producer.json": "91ae8bc84386790c842a32428d6a1e8ee27ed3485b4bae2bf4645783b39920b0"
+      },
+      "checks": []
+    },
+    {
+      "repository": "demand-flexibility",
+      "id": "EN-05",
+      "commit": "9a305c73d060f47409ff6498299074ee09d2703b",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/demand-flexibility/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "deee365106600f82e9e2e3abc6ec047a166c6ceeed6cf174b9d41cd7d7e63dad",
+        "docs/results/2026/12-04/thermal-recovery-two-backups-findings.md": "e65161cb3a7d043bc36135abfc900e364502ee0dc29291690d3f6455e35422e3",
+        "docs/results/2026/12-04/thermal-recovery-two-backups-verification.json": "01750acd02ec46bb5f03ef31021d129e03a6f45eadb6f5317d9b41919f392e23",
+        "successors/thermal-offer-exchange-v1/results/offers.json": "53444bb8cbbc48115eeefe951119ab17469aa84186f73594727d5e60ab2a4b29",
+        "successors/thermal-recovery-two-backups-v1/README.md": "64106fb7e5d5d83b8fe3cf5667738c8e56e0ac03115955f6edb5f3700e8ac446",
+        "successors/thermal-recovery-two-backups-v1/freeze.json": "c80c573439d5dda82ec0254be6d8919d7258d3d095416c265984c75c51225276",
+        "successors/thermal-recovery-two-backups-v1/protocol.json": "f1b0756b906a1af1103548770468ff898229add1c46abb4555b9102cf50a2af6",
+        "successors/thermal-recovery-two-backups-v1/results/first-attempt.json": "fd30a49bb9e900dfbb9c5adf058ac34472eaab8ff95da1a4eede2b1d8b3e1e9d"
+      },
+      "checks": []
+    },
+    {
+      "repository": "distribution-networks",
+      "id": "EN-06",
+      "commit": "32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/distribution-networks/pull/1"
+      ],
+      "studies": [
+        "EN-06"
+      ],
+      "artifacts": {
+        "studies/EN-06/README.md": "dce37125a850bc0b0dc00bd36c3ee56461a6a041b6a3106f11a5153895cf5c7e",
+        "studies/EN-06/first-attempt.json": "c4a24a312d14fb6b73ceeee70d42ffab72658cbe95df271c2b3874c4f5da7e35",
+        "studies/EN-06/freeze.json": "0f9d71d6190fe34c868bc21b0405b0367d649d6063fda791f21f6dc4acb7e5e2",
+        "studies/EN-06/protocol.json": "6a6e0e1bb9040fde8e9658b8a8c11232b72a8c7738de912b2823070c96511020",
+        "studies/EN-06/result.json": "3dbaf08f6fe3fd9303d01ad25fc53f12480a9d9aca02e6af32e1ebb0c610fe9b",
+        "studies/EN-06/run.py": "6c7135e383418427dea4f5c3b6a788229e4ffe829c52f906986f76901749a67a",
+        "studies/EN-06/transfer/README.md": "1ee96c01b6f3f672412c28132e4098f7bb8015e3257ed111a5af07b1a0ac9618",
+        "studies/EN-06/transfer/first-attempt.json": "e0ff959c38bcc1398219a6a1e8029964acad47fccf424a39c9a447e16efadae3",
+        "studies/EN-06/transfer/freeze.json": "b8fc9b5035e4270f621b1882cd73420cfa61f301ed6a5bf2bb561e9d6e383a58",
+        "studies/EN-06/transfer/portable/first-attempt.json": "59ed83b54933ec0cd348913962afc6770bdeb4e153c9f44017f080b27efa8151",
+        "studies/EN-06/transfer/portable/freeze.json": "2378d46d82a44f770125405d82325dbc8edeff0da8e615db871ba5d47c49a734",
+        "studies/EN-06/transfer/portable/protocol.json": "de92a42f9e4bc2396b1aa4be948f7d688966969b73f72b90b75c7bcbef6f92ed",
+        "studies/EN-06/transfer/portable/result.json": "31841247b4a2fe58803f5f479172f49bcc58071a5654155a526b56fe14495f16",
+        "studies/EN-06/transfer/portable/run.py": "6ecff59d256980ad05bbcd016b6ba1133de748b7ed3b538885d239d62860e95b",
+        "studies/EN-06/transfer/project.py": "497a88a04f2cdcadeb60a965b942897a61e543ee7c5e422c046a62d1383ec6ea",
+        "studies/EN-06/transfer/protocol.json": "840b157ced3c3b29779bac84c1b8c2423050e0991e0f653a7544b79d2852917a",
+        "studies/EN-06/transfer/result.json": "ea6886741b7bbee51bdc31216edd72d6b1f3f61873d62e69010804ea54dbc2d6",
+        "studies/EN-06/transfer/run.py": "1a3c9e712e13587c69505e850ca91ab7ca80ff561f0eda9e4aa8c5823f926c4b",
+        "studies/EN-06/transfer/source.json": "0f7c237ada2975c06ba17fa243e90b7f7b63d51c77803904354797992090c9d4",
+        "studies/EN-06/transfer/v1.0.0/failure.json": "ef5e0c50691aae2bd1c1f71dc819656e86f546f5521cec04a98b97ee60a5a78f",
+        "studies/EN-06/transfer/v1.0.0/first-attempt.json": "041cb08cfbc19c2a19837e436cdd0cf5fb7f914d9eeb93bd119ae54d018bf08a",
+        "studies/EN-06/transfer/v1.0.0/freeze.json": "288e21640cca5a7efcf2bb6ec956c0f771cc8a92e894bfda579c10438b3ce6e8",
+        "studies/EN-06/transfer/v1.0.0/protocol.json": "a2a36ba46dc81e2a5325f4495bd453698e140bddebd44015f6743354a91bd91d",
+        "studies/EN-06/transfer/v1.0.0/run.py": "e993348534df800b057f34697e048af7f6e4ae8962560c09a8a5f6fd67c8e449",
+        "studies/EN-06/v1.0.0/failure.json": "885c5b04f20256dac87f5e066413fc6708a4f089ba246eb6ce86e660c58d57ed",
+        "studies/EN-06/v1.0.0/first-attempt.json": "a98af0fccb1b74ebca440709211fc578cb6031c22bcc152cced867fb1049720f",
+        "studies/EN-06/v1.0.0/freeze.json": "7dee13b7d8477d89c9ae3546447292fb39ec89901c8fef548ab99d5b7f29d8e3",
+        "studies/EN-06/v1.0.0/protocol.json": "899eb00015f43371e08cb34f90e2669f3a50452215d639a2ad72fbcf861f4ba0",
+        "studies/EN-06/v1.0.0/run.py": "be3dc0459aa6c52df279af269ebf05da0b022a9538142ea3d9e378a024a4f3df"
+      },
+      "checks": [
+        {
+          "script": "studies/EN-06/run.py",
+          "args": [
+            "--verify"
+          ]
+        },
+        {
+          "script": "studies/EN-06/transfer/portable/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "power-transfer",
+      "id": "EN-07",
+      "commit": "c28ff341d0639f03a9b8903f6135f34fad293a20",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/power-transfer/pull/1"
+      ],
+      "studies": [
+        "EN-07"
+      ],
+      "artifacts": {
+        "studies/EN-07/README.md": "564f0114e1ce2a7bd791ccf8194b6a5fbb024d4894e67f1a6f926c293c03cd1c",
+        "studies/EN-07/first-attempt.json": "05ab8399c51166beae6bf237b7fdd634eed0d88548e4263870f25fde15dfa9d9",
+        "studies/EN-07/freeze.json": "a46b84264015b6518db448edc26f9c096a73db24532f051a23798a801b81a6d5",
+        "studies/EN-07/protocol.json": "fce057ac28b67b98bae24f23550efc672a82eacea03c95900e22ff0b603c56f0",
+        "studies/EN-07/result.json": "c9e2350c29150803bda6006e87021c1e0026212aa8aff839df76bd6c486eb8fa",
+        "studies/EN-07/run.py": "3a3ea6d9bc65ffff174584d35f43ffd40ccfd8e033988a740007cd403c10c3ef"
+      },
+      "checks": [
+        {
+          "script": "studies/EN-07/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "residential-electrical-safety",
+      "id": "EN-08",
+      "commit": "673fecc54c96715a43a545d7d12c9e3f9987d9d3",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/residential-electrical-safety/pull/1"
+      ],
+      "studies": [
+        "EN-08"
+      ],
+      "artifacts": {
+        "studies/EN-08/README.md": "9b1198227d14c4638d59a16ddc48a0bd03ad9453991beee1e6bc334de7a34d81",
+        "studies/EN-08/first-attempt.json": "f2f00522929b093a80c5b72a7fdb8841c067b3374dc3dc1bd65364d70602f5eb",
+        "studies/EN-08/freeze.json": "305c38076bc38e52e5ca3abb1d85202c4ee2e82c6f7c1bf6f3ab3b7fe395f291",
+        "studies/EN-08/protocol.json": "636f6aa61908b48ad21ce992d149b1ed104b45d0f5f9d1274b945398edc2748f",
+        "studies/EN-08/result.json": "d502eb31eca6362562e8d63ceb9b69a67da15fe7d97dca2e5ba0b8c1b82e92da",
+        "studies/EN-08/run.py": "1bbf775fd97321d118647751780c5b6dfcb11ff48e4fe0bd4c0c823a6f7a5f5b"
+      },
+      "checks": [
+        {
+          "script": "studies/EN-08/run.py",
+          "args": [
+            "--verify"
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "script": "evaluation/transfer.py",
+      "args": [],
+      "artifacts": {
+        "evaluation/transfer.py": "275664dbe45258e442f9d6ef222b5a19ae4f1466a046e7ddc0b28315068e63f5"
+      }
+    }
+  ]
+}
