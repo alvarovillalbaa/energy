@@ -165,7 +165,7 @@
     {
       "repository": "distribution-networks",
       "id": "EN-06",
-      "commit": "255e1ed2d51351d764021f5bb38ee848ad17df7a",
+      "commit": "32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b",
       "reviews": [
         "https://github.com/alvarovillalbaa/distribution-networks/pull/1"
       ],
@@ -179,9 +179,14 @@
         "studies/EN-06/protocol.json": "6a6e0e1bb9040fde8e9658b8a8c11232b72a8c7738de912b2823070c96511020",
         "studies/EN-06/result.json": "3dbaf08f6fe3fd9303d01ad25fc53f12480a9d9aca02e6af32e1ebb0c610fe9b",
         "studies/EN-06/run.py": "6c7135e383418427dea4f5c3b6a788229e4ffe829c52f906986f76901749a67a",
-        "studies/EN-06/transfer/README.md": "1843bdaeeeb6eb24abe96cd66bd23b122aae2f235062f7b2b94fb810b8ed2b60",
+        "studies/EN-06/transfer/README.md": "1ee96c01b6f3f672412c28132e4098f7bb8015e3257ed111a5af07b1a0ac9618",
         "studies/EN-06/transfer/first-attempt.json": "e0ff959c38bcc1398219a6a1e8029964acad47fccf424a39c9a447e16efadae3",
         "studies/EN-06/transfer/freeze.json": "b8fc9b5035e4270f621b1882cd73420cfa61f301ed6a5bf2bb561e9d6e383a58",
+        "studies/EN-06/transfer/portable/first-attempt.json": "59ed83b54933ec0cd348913962afc6770bdeb4e153c9f44017f080b27efa8151",
+        "studies/EN-06/transfer/portable/freeze.json": "2378d46d82a44f770125405d82325dbc8edeff0da8e615db871ba5d47c49a734",
+        "studies/EN-06/transfer/portable/protocol.json": "de92a42f9e4bc2396b1aa4be948f7d688966969b73f72b90b75c7bcbef6f92ed",
+        "studies/EN-06/transfer/portable/result.json": "31841247b4a2fe58803f5f479172f49bcc58071a5654155a526b56fe14495f16",
+        "studies/EN-06/transfer/portable/run.py": "6ecff59d256980ad05bbcd016b6ba1133de748b7ed3b538885d239d62860e95b",
         "studies/EN-06/transfer/project.py": "497a88a04f2cdcadeb60a965b942897a61e543ee7c5e422c046a62d1383ec6ea",
         "studies/EN-06/transfer/protocol.json": "840b157ced3c3b29779bac84c1b8c2423050e0991e0f653a7544b79d2852917a",
         "studies/EN-06/transfer/result.json": "ea6886741b7bbee51bdc31216edd72d6b1f3f61873d62e69010804ea54dbc2d6",
@@ -206,7 +211,7 @@
           ]
         },
         {
-          "script": "studies/EN-06/transfer/run.py",
+          "script": "studies/EN-06/transfer/portable/run.py",
           "args": [
             "--verify"
           ]

@@ -23,12 +23,12 @@
       "value": "16 / 48",
       "unit": "complete windows on constrained feeders",
       "finding": "The selected mix cleared 27 windows on a single bus. With feeder limits it cleared 16. Against the feeder benchmark, mean unmet demand fell from 75.84 to 46.79 MWh while wire losses rose from 12.04 to 13.11 MWh.",
-      "limit": "Synthetic radial network and 48-hour events. Serving more energy can raise absolute loss.",
+      "limit": "The 1.0.2 correction removed two rounding artifacts on the same synthetic 48-hour events. Service counts held. Serving more energy can raise absolute loss.",
       "next": "Match served load before comparing losses and test local storage against feeder upgrades.",
       "field": "energy",
       "links": {
-        "Report": "https://github.com/alvarovillalbaa/distribution-networks/blob/255e1ed2d51351d764021f5bb38ee848ad17df7a/studies/EN-06/README.md",
-        "Transfer": "https://github.com/alvarovillalbaa/distribution-networks/blob/255e1ed2d51351d764021f5bb38ee848ad17df7a/studies/EN-06/transfer/README.md",
+        "Report": "https://github.com/alvarovillalbaa/distribution-networks/blob/32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b/studies/EN-06/README.md",
+        "Transfer": "https://github.com/alvarovillalbaa/distribution-networks/blob/32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b/studies/EN-06/transfer/README.md",
         "PR": "https://github.com/alvarovillalbaa/distribution-networks/pull/1"
       }
     },

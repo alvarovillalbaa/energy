@@ -16,9 +16,11 @@ Same synthetic demand and stock. Reusing these windows limits generalization. Co
 
 **16 / 48** complete windows on constrained feeders. The selected mix cleared 27 windows on a single bus. With feeder limits it cleared 16. Against the feeder benchmark, mean unmet demand fell from 75.84 to 46.79 MWh while wire losses rose from 12.04 to 13.11 MWh.
 
+The 1.0.2 replay treats differences within 16 floating-point steps of the feeder target as equality. Two apparent 0.42 kWh deficits relative to the reference became ties on the same cases. All 48 service classifications held. The original 1.0.1 results remain available.
+
 Synthetic radial network and 48-hour events. Serving more energy can raise absolute loss. Match served load before comparing losses and test local storage against feeder upgrades.
 
-[Report](https://github.com/alvarovillalbaa/distribution-networks/blob/255e1ed2d51351d764021f5bb38ee848ad17df7a/studies/EN-06/README.md) · [Transfer](https://github.com/alvarovillalbaa/distribution-networks/blob/255e1ed2d51351d764021f5bb38ee848ad17df7a/studies/EN-06/transfer/README.md) · [PR](https://github.com/alvarovillalbaa/distribution-networks/pull/1)
+[Report](https://github.com/alvarovillalbaa/distribution-networks/blob/32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b/studies/EN-06/README.md) · [Transfer](https://github.com/alvarovillalbaa/distribution-networks/blob/32551f4b10dbf0c42b0abcecdc5af2df5f1cc47b/studies/EN-06/transfer/README.md) · [PR](https://github.com/alvarovillalbaa/distribution-networks/pull/1)
 
 ## EN-01 · Light capture and useful yield
 
