@@ -2,7 +2,7 @@
 
 **Can a broader supply mix deliver more useful electricity?** A diversified portfolio met more requests. Feeder constraints removed 11 of its 27 successful single-bus cases. Compare losses at the same delivered service before choosing a storage strategy.
 
-[Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
+[Research questions](docs/research/delivered-service/README.md) · [References](REFERENCES.md) · [Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
 
 Open the HTML file locally for filtering and comparisons. The catalogue works offline. Linked reports on GitHub point to the reviewed commits.
 
